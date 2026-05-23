@@ -1,0 +1,256 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Consolas, monospace;
+
+    background:black;
+
+    color:white;
+
+    overflow-y:auto;
+}
+
+/* BACKGROUND */
+
+.background{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    background:
+    linear-gradient(
+        -45deg,
+        #020024,
+        #090979,
+        #4b0082,
+        #000000
+    );
+
+    background-size:400% 400%;
+
+    animation:
+    galaxyMove 15s ease infinite;
+
+    z-index:-1;
+}
+
+@keyframes galaxyMove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+/* CONTENT */
+
+.lovePage{
+
+    min-height:100vh;
+
+    padding:100px 20px;
+
+    max-width:700px;
+
+    margin:auto;
+
+    text-align:center;
+}
+
+.lovePage h1{
+
+    font-size:3rem;
+
+    margin-bottom:50px;
+}
+
+.lovePage p{
+
+    font-size:1.1rem;
+
+    line-height:2.3rem;
+
+    margin-bottom:35px;
+
+    color:#e8ecff;
+}
+
+.poem{
+
+    margin-top:60px;
+
+    font-size:1.8rem;
+
+    line-height:3rem;
+}
+
+/* MEMORY GALLERY */
+
+.memoryGallery{
+
+    margin-top:60px;
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:25px;
+}
+
+.memoryGallery img{
+
+    width:220px;
+
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+
+    border:
+    2px solid rgba(255,255,255,0.2);
+
+    box-shadow:
+    0 0 25px rgba(142,167,255,0.4);
+
+    transition:0.4s;
+}
+
+.memoryGallery img:hover{
+
+    transform:
+    scale(1.05);
+
+    box-shadow:
+    0 0 40px rgba(125,249,255,0.6);
+}
+
+/* THIRD PAGE BUTTON */
+
+.thirdButton{
+
+    display:inline-block;
+
+    margin-top:60px;
+
+    padding:16px 40px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:bold;
+
+    background:
+    linear-gradient(
+        45deg,
+        #8ea7ff,
+        #7df9ff,
+        #c6b8ff
+    );
+
+    box-shadow:
+    0 0 20px #8ea7ff,
+    0 0 50px #7df9ff;
+
+    transition:0.4s;
+}
+
+.thirdButton:hover{
+
+    transform:scale(1.08);
+}
+
+/* ===== GALAXY BACKGROUND ===== */
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+  }
+  
+  /* optional dark galaxy background */
+  body {
+    background: radial-gradient(circle at bottom, #050510, #000);
+  }
+  
+  /* star layer */
+  .stars {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+  }
+  
+  .star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.6;
+    animation: twinkle 3s infinite ease-in-out;
+  }
+  
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.2; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.5); }
+  }
+  
+  /* keeps content above stars */
+  .content {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ===== GALAXY STARS (ADD ON TOP OF YOUR DESIGN) ===== */
+
+.stars {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+  }
+  
+  .star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.6;
+    animation: twinkle 3s infinite ease-in-out;
+  }
+  
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.2; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.5); }
+  }
+
+  .content {
+    position: relative;
+    z-index: 1;
+  }

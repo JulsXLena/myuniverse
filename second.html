@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>For Juls</title>
+
+<link rel="stylesheet"
+href="second.css">
+
+</head>
+
+<body>
+
+    <div class="stars"></div>
+    <div class="content">
+
+        <!-- EVERYTHING YOU ALREADY BUILT STAYS EXACTLY HERE -->
+      
+      </div>
+
+    <audio id="bgMusic" autoplay loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="background"></div>
+
+<div class="lovePage">
+
+    <h1>
+        Dear Juls ♥
+    </h1>
+
+    <p>
+        I don't think you truly understand
+        how much you mean to me.
+    </p>
+
+    <p>
+        Somehow you became my safest place,
+        my favorite thought,
+        and the best part of my days.
+    </p>
+
+    <p>
+        Even in silence,
+        somehow my heart still finds you.
+    </p>
+
+    <p>
+        Loving you feels like
+        finding home in a person.
+    </p>
+
+    <div class="memoryGallery">
+
+        <img src="pic2.jpg">
+    
+        <img src="pic3.jpg">
+    
+        <img src="pic4.jpg">
+    
+    </div>
+
+    <div class="poem">
+
+        Roses are red<br>
+        violets are blue<br>
+        in every universe<br>
+        I would still choose you ♥
+
+    </div>
+
+    <a href="third.html"
+class="thirdButton">
+
+    In Every Universe ✨
+
+</a>
+
+</div> <!-- this closes .content -->
+
+<script src="script.js"></script>
+
+<script>
+    const starsContainer = document.querySelector(".stars");
+    
+    for (let i = 0; i < 80; i++) {
+      const star = document.createElement("div");
+      star.classList.add("star");
+    
+      star.style.top = Math.random() * 100 + "vh";
+      star.style.left = Math.random() * 100 + "vw";
+      star.style.animationDuration = (Math.random() * 3 + 1) + "s";
+    
+      starsContainer.appendChild(star);
+    }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Juls Universe</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="stars"></div>
+    <div class="content">
+
+        <!-- EVERYTHING YOU ALREADY BUILT STAYS EXACTLY HERE -->
+      
+      </div>
+      
+<!-- MUSIC -->
+
+<audio id="bgMusic" autoplay loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- START SCREEN -->
+
+<div id="startScreen">
+
+    <div class="startContent">
+
+        <h1>Juls Universe ✨</h1>
+
+        <p>
+            a universe made for someone special
+        </p>
+
+        <button id="startButton">
+            Enter Universe
+        </button>
+
+    </div>
+
+</div>
+
+<!-- BACKGROUND -->
+
+<div class="background"></div>
+
+<div class="stars"></div>
+
+<!-- MAIN CARD -->
+
+<div class="mainCard">
+
+    <img
+    src="pic1.jpg"
+    class="mainImage">
+
+    <h1>
+        Juls ✨
+    </h1>
+
+    <p>
+        Out of every star in every galaxy...
+        somehow my heart still found you.
+    </p>
+
+    <a href="second.html"
+    class="nextButton">
+
+        Open My Heart
+
+    </a>
+
+</div> <!-- this closes .content -->
+
+<script src="script.js"></script>
+
+<script>
+    const starsContainer = document.querySelector(".stars");
+    
+    for (let i = 0; i < 80; i++) {
+      const star = document.createElement("div");
+      star.classList.add("star");
+    
+      star.style.top = Math.random() * 100 + "vh";
+      star.style.left = Math.random() * 100 + "vw";
+      star.style.animationDuration = (Math.random() * 3 + 1) + "s";
+    
+      starsContainer.appendChild(star);
+    }
+    </script>
+
+</body>
+</html>

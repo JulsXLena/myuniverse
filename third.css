@@ -1,0 +1,390 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* HTML + BODY */
+
+html,
+body{
+
+    width:100%;
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    font-family:Consolas, monospace;
+
+    background:black;
+
+    color:white;
+}
+
+/* BODY */
+
+body{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    padding:60px 20px;
+}
+
+/* BACKGROUND */
+
+.background{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100vw;
+    height:100vh;
+
+    background:
+    radial-gradient(
+        circle at top,
+        #4b0082 0%,
+        #090979 35%,
+        #020024 70%,
+        #000000 100%
+    );
+
+    z-index:-5;
+}
+
+/* STARS */
+
+.stars{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    z-index:-2;
+
+    pointer-events:none;
+}
+
+.star{
+
+    position:absolute;
+
+    width:3px;
+    height:3px;
+
+    border-radius:50%;
+
+    background:white;
+
+    opacity:0.9;
+
+    box-shadow:
+    0 0 10px white,
+    0 0 20px white,
+    0 0 40px white;
+}
+
+/* MAIN CARD */
+
+.futureCard{
+
+    width:420px;
+
+    max-width:100%;
+
+    padding:45px 35px;
+
+    border-radius:35px;
+
+    background:
+    rgba(10,10,30,0.55);
+
+    border:
+    1px solid rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(18px);
+
+    text-align:center;
+
+    box-shadow:
+    0 0 40px rgba(142,167,255,0.25);
+
+    animation:
+    fadeUp 1.5s ease;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+}
+
+/* IMAGE */
+
+.futureImage{
+
+    width:190px;
+    height:190px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    margin-bottom:25px;
+
+    border:
+    4px solid rgba(255,255,255,0.25);
+
+    box-shadow:
+    0 0 30px rgba(142,167,255,0.7),
+    0 0 70px rgba(125,249,255,0.4);
+}
+
+/* TITLE */
+
+.futureCard h1{
+
+    font-size:2.5rem;
+
+    line-height:4rem;
+
+    margin-bottom:25px;
+
+    text-shadow:
+    0 0 15px #8ea7ff;
+}
+
+/* INTRO TEXT */
+
+.intro{
+
+    line-height:2rem;
+
+    color:#e8ecff;
+
+    margin-bottom:40px;
+
+    font-size:1rem;
+}
+
+/* PROMISES */
+
+.promises{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    margin-bottom:45px;
+}
+
+.promise{
+
+    padding:16px;
+
+    border-radius:20px;
+
+    background:
+    rgba(255,255,255,0.08);
+
+    box-shadow:
+    0 0 20px rgba(142,167,255,0.15);
+
+    transition:0.4s;
+}
+
+.promise:hover{
+
+    transform:scale(1.03);
+
+    box-shadow:
+    0 0 35px rgba(125,249,255,0.35);
+}
+
+/* BUTTON */
+
+#secretButton{
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-weight:bold;
+
+    font-size:1rem;
+
+    background:
+    linear-gradient(
+        45deg,
+        #8ea7ff,
+        #7df9ff,
+        #c6b8ff
+    );
+
+    box-shadow:
+    0 0 20px #8ea7ff,
+    0 0 50px #7df9ff;
+
+    transition:0.4s;
+}
+
+#secretButton:hover{
+
+    transform:scale(1.08);
+}
+
+/* SECRET MESSAGE */
+
+#hiddenMessage{
+
+    margin-top:40px;
+
+    line-height:2rem;
+
+    color:#ffffff;
+
+    opacity:0;
+
+    transform:translateY(20px);
+
+    transition:1s;
+}
+
+/* MOBILE */
+
+@media(max-width:500px){
+
+    .futureCard{
+
+        padding:35px 25px;
+    }
+
+    .futureCard h1{
+
+        font-size:2rem;
+
+        line-height:3rem;
+    }
+
+    .futureImage{
+
+        width:160px;
+        height:160px;
+    }
+
+    .intro{
+
+        font-size:0.95rem;
+    }
+}
+
+/* ===== GALAXY BACKGROUND ===== */
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+  }
+  
+  /* optional dark galaxy background */
+  body {
+    background: radial-gradient(circle at bottom, #050510, #000);
+  }
+  
+  /* star layer */
+  .stars {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+  }
+  
+  .star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.6;
+    animation: twinkle 3s infinite ease-in-out;
+  }
+  
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.2; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.5); }
+  }
+  
+  /* keeps content above stars */
+  .content {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ===== GALAXY STARS (ADD ON TOP OF YOUR DESIGN) ===== */
+
+.stars {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+  }
+  
+  .star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.6;
+    animation: twinkle 3s infinite ease-in-out;
+  }
+  
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.2; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.5); }
+  }
+
+  .content {
+    position: relative;
+    z-index: 1;
+  }
